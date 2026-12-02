@@ -1,6 +1,6 @@
 {
     "name": "blokbay/prestashop-crypto-tickets",
-    "description": "Blokbay Crypto Tickets and Revenue Split for PrestaShop: event tickets paid in USDT or USDC, revenue split at the moment of payment between organizer, venue and partners (up to 7 wallets). 1% per payment.",
+    "description": "Crypto event tickets for PrestaShop by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
     "type": "prestashop-module",
     "license": "MIT",
     "keywords": [
@@ -14,7 +14,8 @@
         "usdt",
         "usdc",
         "bitcoin",
-        "non-custodial"
+        "non-custodial",
+        "decentralized crypto payment gateway"
     ],
     "homepage": "https://blokbay.com/crypto-split-payments",
     "authors": [
