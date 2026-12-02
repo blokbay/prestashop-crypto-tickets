@@ -27,3 +27,13 @@ Split not active on the account yet (`split_unavailable`), an order below 10 USD
 Split payments are made in USDC or USDT on EVM networks (Ethereum, Polygon, BNB Chain, Base, Arbitrum). Cart currency: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED.
 
 License: MIT (see LICENSE).
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+Test mode does not cover orders split between several wallets: those are always real payments. To try the split itself, make a small real order.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
