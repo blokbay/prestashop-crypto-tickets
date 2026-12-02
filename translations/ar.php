@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: الدفعة لا تطابق هذا الطلب (المبلغ أو المحافظ). تحقق منها في حسابك في Blokbay؛ لم يُغيَّر الطلب.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: لا يُقسَّم هذا الطلب تلقائيًا (%1$s). يذهب المبلغ كاملًا إلى محفظة حسابك في Blokbay؛ ادفع هذه الحصص بنفسك: %2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'يقبل Blokbay الأسعار بـ %2$s. يعمل هذا المتجر بـ %1$s، لذلك تبقى طريقة الدفع مخفية عند الدفع.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'اربط حسابك في Blokbay: حتى ذلك الحين تبقى طريقة الدفع مخفية عند الدفع.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'تقسيم إيرادات التذاكر بالعملات المشفرة';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'تقسيم إيرادات التذاكر بالعملات المشفرة: لم تُحفظ الحصص.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'تذاكر بالعملات المشفرة';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'لم يُقسَّم تلقائيًا (%s): ذهب المبلغ كاملًا إلى محفظة حسابك في Blokbay. ادفع هذه الحصص بنفسك:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'عنوان webhook واحد لكل حساب Blokbay: أبقِ عنوان وحدة Blokbay للمدفوعات بالعملات المشفرة (%s). تُقرأ مدفوعات هذه الوحدة منه أيضًا.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'تُحتسب آخر %d طلبات فقط: اختر فترة أقصر.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'افتح حسابك ببريدك الإلكتروني (بلا مستندات)، وأضف محفظتك، وأنشئ المفاتيح في "المدفوعات على موقعك"، ثم الصق أدناه المفتاح السري والمفتاح العام وسر توقيع webhook.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'فتح إعدادات %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'اختياري. تُحتسب المنتجات التي تحمل اسم الفعالية نفسه معًا في الملخص (مثل التذكرة العادية وتذكرة VIP لحفل واحد).';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'الطلبات';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'المنظّم';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'قُسِّم لحظة الدفع:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'استلام المبلغ كاملًا في محفظة حسابي في Blokbay وعرض الحصص الواجب دفعها في الطلب';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'تعذّر إنشاء الدفعة بالعملات المشفرة لهذا الطلب. حاول مرة أخرى أو اختر طريقة أخرى.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = 'تستخدم هذه الوحدة اتصال Blokbay الخاص بوحدة Blokbay أخرى (%s): اربط حسابك أو أعد ربطه هناك مرة واحدة للجميع.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'لا يمكن دفع هذا الطلب بالعملات المشفرة. اختر طريقة دفع أخرى.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'التذاكر';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'تذاكر، الطلب %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'حتى 7 محافظ في كل دفعة، بما فيها المنظّم. استخدم محافظ USDC/USDT على شبكات EVM ‏(Ethereum وPolygon وBNB Chain وBase وArbitrum): العنوان نفسه يستقبل على كل الشبكات. الحصص نسب مئوية من سعر التذكرة بمنزلتين عشريتين على الأكثر؛ ولا يمكن أن يتجاوز مجموعها 100%.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'يتم استخدام مفاتيح وحدة Blokbay للمدفوعات بالعملات المشفرة.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'المحفظة (EVM، ‏0x...)';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'سر توقيع webhook';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'عندما لا يمكن تقسيم الطلب تلقائيًا';

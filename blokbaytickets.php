@@ -13,6 +13,7 @@ if (!defined('_PS_VERSION_')) {
 
 require_once __DIR__ . '/classes/BlokbayTicketsApi.php';
 require_once __DIR__ . '/classes/BlokbayTicketsBridge.php';
+require_once __DIR__ . '/classes/BlokbayTicketsConnect.php';
 require_once __DIR__ . '/classes/BlokbayTicketsWallet.php';
 require_once __DIR__ . '/classes/BlokbayTicketsShares.php';
 require_once __DIR__ . '/classes/BlokbayTicketsStore.php';
@@ -29,6 +30,7 @@ class Blokbaytickets extends PaymentModule
 {
     public const PREFIX = 'BLOKBAYTICKETS';
     public const CONF = [
+        'BLOKBAYTICKETS_CONNECTED', 'BLOKBAYTICKETS_WEBHOOK_SEEN', 'BLOKBAYTICKETS_COINS', 'BLOKBAYTICKETS_CONNECT_STATUS', 'BLOKBAYTICKETS_CONNECT_STATE',
         'BLOKBAYTICKETS_SECRET_KEY', 'BLOKBAYTICKETS_PUBLIC_KEY', 'BLOKBAYTICKETS_WEBHOOK_SECRET', 'BLOKBAYTICKETS_BASE_URL',
         'BLOKBAYTICKETS_MAIN_WALLET', 'BLOKBAYTICKETS_MAIN_NAME', 'BLOKBAYTICKETS_FALLBACK', 'BLOKBAYTICKETS_SHOP_UID',
         'BLOKBAYTICKETS_OS_AWAITING', 'BLOKBAYTICKETS_SPLIT_OFF', 'BLOKBAYTICKETS_SPLIT_STATE',
@@ -42,7 +44,7 @@ class Blokbaytickets extends PaymentModule
     {
         $this->name = 'blokbaytickets';
         $this->tab = 'payments_gateways';
-        $this->version = '1.0.0';
+        $this->version = '1.1.0';
         $this->author = 'Blokbay';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -598,6 +600,7 @@ class Blokbaytickets extends PaymentModule
         if (!$v['ok']) {
             return $shared ? null : [400, $v['error']];
         }
+        Configuration::updateValue(self::PREFIX . '_WEBHOOK_SEEN', (string) time());
         if ($v['event']['type'] === 'ping') {
             return $shared ? null : [200, 'pong'];
         }
@@ -831,6 +834,7 @@ class Blokbaytickets extends PaymentModule
 
     public function getContent()
     {
+        BlokbayTicketsBridge::connectActions($this, self::PREFIX, 'prestashop-tickets');
         $out = '';
         $adminUrl = AdminController::$currentIndex . '&configure=' . $this->name . '&token=' . Tools::getAdminTokenLite('AdminModules');
         $editing = null;
@@ -875,12 +879,7 @@ class Blokbaytickets extends PaymentModule
         if (Configuration::get('BLOKBAYTICKETS_SPLIT_STATE') === 'off') {
             $out .= $this->displayWarning($this->t('Automatic split is not active on your Blokbay account yet: orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can set the shares now; they are used as soon as the split is active.'));
         }
-        $k = $this->keys();
-        if ($k['secret'] === '') {
-            $out .= $this->displayWarning($this->t('Connect your Blokbay account: until then the payment method stays hidden at checkout.') . ' ' . $this->t('Open your account with your email (no documents), add your wallet, create the keys in "Payments on your site", then paste the secret key, the public key and the webhook signing secret below.'));
-        } elseif (!$k['own']) {
-            $out .= $this->displayConfirmation($this->t('Using the keys of the Blokbay crypto payments module.'));
-        }
+        $out .= BlokbayTicketsBridge::connectHtml($this, self::PREFIX);
         if ($this->mainWallet() === '') {
             $out .= $this->displayWarning($this->t('Main wallet') . ': ' . $this->t('the main wallet is not set in the payment settings'));
         }
@@ -893,10 +892,6 @@ class Blokbaytickets extends PaymentModule
                 : sprintf($this->t('In Blokbay (Payments on your site) set the webhook URL to: %s'), $webhook))
                 . ' ' . $this->t('Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account.'),
             'input' => [
-                ['type' => 'text', 'label' => $this->t('Secret key'), 'name' => 'BLOKBAYTICKETS_SECRET_KEY', 'desc' => $this->t('Leave the three keys empty to use the keys already saved in the Blokbay crypto payments module.')],
-                ['type' => 'text', 'label' => $this->t('Public key'), 'name' => 'BLOKBAYTICKETS_PUBLIC_KEY'],
-                ['type' => 'text', 'label' => $this->t('Webhook signing secret'), 'name' => 'BLOKBAYTICKETS_WEBHOOK_SECRET', 'desc' => $this->t('Saved. Leave empty to keep it.')],
-                ['type' => 'text', 'label' => $this->t('API address'), 'name' => 'BLOKBAYTICKETS_BASE_URL', 'desc' => $this->t('Leave as it is.')],
                 ['type' => 'text', 'label' => $this->t('Main wallet'), 'name' => 'BLOKBAYTICKETS_MAIN_WALLET', 'desc' => $this->t('Your EVM wallet (0x...), best the same one set in your Blokbay account. It receives the organizer share when an event has no organizer wallet, plus shipping, fees and products without shares.')],
                 ['type' => 'text', 'label' => $this->t('Name of the main wallet'), 'name' => 'BLOKBAYTICKETS_MAIN_NAME'],
                 ['type' => 'select', 'label' => $this->t('When an order cannot be split automatically'), 'name' => 'BLOKBAYTICKETS_FALLBACK', 'desc' => $this->t('For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.'),
@@ -904,6 +899,18 @@ class Blokbaytickets extends PaymentModule
                         ['id' => 'single', 'name' => $this->t('Take the payment in full to the wallet of my Blokbay account and list the parts to pay in the order')],
                         ['id' => 'refuse', 'name' => $this->t('Do not offer this payment method for that order')],
                     ], 'id' => 'id', 'name' => 'name']],
+            ],
+            'submit' => ['title' => $this->t('Save')],
+        ]];
+        list($advancedTitle, $advancedNote) = BlokbayTicketsBridge::connectCore(self::PREFIX)->advanced();
+        $formKeys = ['form' => [
+            'legend' => ['title' => $advancedTitle],
+            'description' => $advancedNote,
+            'input' => [
+                ['type' => 'text', 'label' => $this->t('Secret key'), 'name' => 'BLOKBAYTICKETS_SECRET_KEY', 'desc' => $this->t('Leave the three keys empty to use the keys already saved in the Blokbay crypto payments module.')],
+                ['type' => 'text', 'label' => $this->t('Public key'), 'name' => 'BLOKBAYTICKETS_PUBLIC_KEY'],
+                ['type' => 'text', 'label' => $this->t('Webhook signing secret'), 'name' => 'BLOKBAYTICKETS_WEBHOOK_SECRET', 'desc' => $this->t('Saved. Leave empty to keep it.')],
+                ['type' => 'text', 'label' => $this->t('API address'), 'name' => 'BLOKBAYTICKETS_BASE_URL', 'desc' => $this->t('Leave as it is.')],
             ],
             'submit' => ['title' => $this->t('Save')],
         ]];
@@ -999,6 +1006,6 @@ class Blokbaytickets extends PaymentModule
             ],
         ]]);
 
-        return $out . $helper->generateForm([$form]) . $this->display(__FILE__, 'views/templates/admin/configure.tpl');
+        return $out . $helper->generateForm([$form, $formKeys]) . $this->display(__FILE__, 'views/templates/admin/configure.tpl');
     }
 }

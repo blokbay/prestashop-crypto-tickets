@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: भुगतान इस ऑर्डर से मेल नहीं खाता (रकम या वॉलेट)। इसे अपने Blokbay खाते में जाँचो; ऑर्डर में कोई बदलाव नहीं किया गया।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: यह ऑर्डर अपने आप नहीं बाँटा गया (%1$s)। पूरा भुगतान तुम्हारे Blokbay खाते के वॉलेट में जाता है; ये हिस्से तुम खुद चुकाओ: %2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay %2$s में कीमतें स्वीकार करता है। यह स्टोर %1$s में चलता है, इसलिए चेकआउट पर यह भुगतान तरीका छिपा रहता है।';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'अपना Blokbay खाता जोड़ो: तब तक चेकआउट पर यह भुगतान तरीका छिपा रहेगा।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'क्रिप्टो टिकट बँटवारा';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'क्रिप्टो टिकट बँटवारा: हिस्से सेव नहीं हुए।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'क्रिप्टो टिकट';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'अपने आप नहीं बाँटा गया (%s): पूरा भुगतान तुम्हारे Blokbay खाते के वॉलेट में गया। ये हिस्से तुम खुद चुकाओ:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'हर Blokbay खाते के लिए एक ही वेबहुक URL: Blokbay क्रिप्टो भुगतान मॉड्यूल का URL (%s) रहने दें। इस मॉड्यूल के भुगतान भी वहीं से पढ़े जाते हैं।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'सिर्फ़ आख़िरी %d ऑर्डर गिने गए हैं: छोटी अवधि चुनो।';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'अपने ईमेल से खाता खोलो (कोई दस्तावेज़ नहीं), अपना वॉलेट जोड़ो, "तुम्हारी साइट पर भुगतान" में कीज़ बनाओ, फिर नीचे सीक्रेट की, पब्लिक की और webhook साइनिंग सीक्रेट पेस्ट करो।';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = '%s की सेटिंग खोलें';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'वैकल्पिक। एक ही इवेंट नाम वाले उत्पाद सारांश में साथ गिने जाते हैं (जैसे एक कॉन्सर्ट का सामान्य और VIP टिकट)।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'ऑर्डर';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'आयोजक';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'भुगतान के समय बाँटा गया:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'पूरा भुगतान मेरे Blokbay खाते के वॉलेट में लो और ऑर्डर में चुकाने वाले हिस्से लिखो';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'इस ऑर्डर के लिए क्रिप्टो भुगतान नहीं बन सका। दोबारा कोशिश करें या कोई दूसरा तरीका चुनें।';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = 'यह मॉड्यूल किसी अन्य Blokbay मॉड्यूल (%s) के Blokbay कनेक्शन का उपयोग करता है: अपना खाता वहीं एक बार कनेक्ट या दोबारा कनेक्ट करें, सभी के लिए।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'यह ऑर्डर क्रिप्टो से नहीं चुकाया जा सकता। कोई दूसरा भुगतान तरीका चुनें।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'टिकट';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'टिकट, ऑर्डर %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'हर भुगतान में आयोजक समेत अधिकतम 7 वॉलेट। EVM नेटवर्क (Ethereum, Polygon, BNB Chain, Base, Arbitrum) पर USDC/USDT वॉलेट इस्तेमाल करो: एक ही पता हर नेटवर्क पर भुगतान पाता है। हिस्से टिकट की कीमत के प्रतिशत हैं, ज़्यादा से ज़्यादा 2 दशमलव तक; सब मिलाकर 100% से ज़्यादा नहीं हो सकते।';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Blokbay क्रिप्टो भुगतान मॉड्यूल की कुंजियाँ इस्तेमाल हो रही हैं।';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'वॉलेट (EVM, 0x...)';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Webhook साइनिंग सीक्रेट';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'जब कोई ऑर्डर अपने आप नहीं बाँटा जा सकता';

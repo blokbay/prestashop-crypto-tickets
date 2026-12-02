@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets : le paiement ne correspond pas à cette commande (montant ou wallets). Vérifie-le dans ton compte Blokbay ; la commande n\'a pas été modifiée.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets : cette commande n\'est pas partagée automatiquement (%1$s). Le paiement va en totalité sur le wallet de ton compte Blokbay ; paie toi-même ces parts : %2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay accepte les prix en %2$s. Cette boutique fonctionne en %1$s, le moyen de paiement reste donc masqué au paiement.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Connecte ton compte Blokbay : d\'ici là, le moyen de paiement reste masqué au paiement.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'Partage des billets en crypto';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'Partage des billets en crypto : les parts n\'ont pas été enregistrées.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'Billets en crypto';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'Non partagé automatiquement (%s) : le paiement est allé en totalité sur le wallet de ton compte Blokbay. Paie toi-même ces parts :';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Une seule URL de webhook par compte Blokbay : garde l\'URL du module de paiements crypto Blokbay (%s). Les paiements de ce module y sont lus aussi.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'Seules les %d dernières commandes sont comptées : choisis une période plus courte.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'Ouvre ton compte avec ton e-mail (aucun document), ajoute ton wallet, crée les clés dans « Paiements sur ton site », puis colle ci-dessous la clé secrète, la clé publique et le secret de signature du webhook.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'Ouvrir les réglages de %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'Facultatif. Les produits portant le même nom d\'événement sont comptés ensemble dans le récapitulatif (par exemple le billet standard et le billet VIP d\'un concert).';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'Commandes';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'Organisateur';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'Partagé au moment du paiement :';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'Encaisser le paiement en totalité sur le wallet de mon compte Blokbay et indiquer dans la commande les parts à payer';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'Le paiement en crypto n\'a pas pu être créé pour cette commande. Réessaie ou choisis un autre moyen.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = 'Ce module utilise la connexion Blokbay d\'un autre module Blokbay (%s) : connectez ou reconnectez votre compte là-bas, une fois pour tous.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'Cette commande ne peut pas être payée en crypto. Choisis un autre moyen de paiement.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'Billets';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'Billets, commande %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'Jusqu\'à 7 wallets par paiement, organisateur compris. Utilise des wallets USDC/USDT sur les réseaux EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum) : la même adresse reçoit sur tous les réseaux. Les parts sont des pourcentages du prix du billet avec 2 décimales au plus ; ensemble elles ne peuvent pas dépasser 100 %.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Utilisation des clés du module de paiements crypto Blokbay.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'Wallet (EVM, 0x...)';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Secret de signature du webhook';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'Quand une commande ne peut pas être partagée automatiquement';

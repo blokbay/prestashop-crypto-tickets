@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets：该付款与此订单不符（金额或钱包）。请在你的 Blokbay 账户中核对；订单未作更改。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets：此订单未自动分账（%1$s）。款项全额进入你的 Blokbay 账户钱包；请自行支付以下份额：%2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay 接受以 %2$s 计价。此商店使用 %1$s，因此结账时不会显示此支付方式。';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = '请连接你的 Blokbay 账户：在此之前结账时不会显示此支付方式。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = '加密货币门票分账';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = '加密货币门票分账：份额未保存。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = '加密货币门票';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = '未自动分账（%s）：款项已全额进入你的 Blokbay 账户钱包。请自行支付以下份额：';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = '每个 Blokbay 账户只有一个 Webhook URL：请保留 Blokbay 加密货币支付模块的 URL（%s）。本模块的付款也会从那里读取。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = '仅统计最近 %d 个订单：请选择更短的时间段。';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = '用你的邮箱开户（无需任何文件），添加你的钱包，在“你网站上的付款”中创建密钥，然后在下方粘贴密钥、公钥和 webhook 签名密钥。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = '打开 %s 的设置';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = '可选。活动名称相同的商品会在汇总中合并统计（例如同一场音乐会的普通票和 VIP 票）。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = '订单';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = '主办方';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = '在付款时分账：';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = '将款项全额收入我的 Blokbay 账户钱包，并在订单中列出需支付的份额';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = '无法为此订单创建加密货币付款。请重试或选择其他支付方式。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = '此模块使用另一个 Blokbay 模块（%s）的 Blokbay 连接：请在那里连接或重新连接您的账户，一次即可适用于所有模块。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = '此订单无法用加密货币支付。请选择其他支付方式。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = '门票';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = '门票，订单 %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = '每笔付款最多 7 个钱包，包括主办方。请使用 EVM 网络（Ethereum、Polygon、BNB Chain、Base、Arbitrum）上的 USDC/USDT 钱包：同一地址可在所有网络收款。份额是门票价格的百分比，最多 2 位小数；合计不能超过 100%。';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = '正在使用 Blokbay 加密货币支付模块的密钥。';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = '钱包（EVM，0x...）';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Webhook 签名密钥';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = '订单无法自动分账时';

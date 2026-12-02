@@ -16,7 +16,7 @@ Split not active on the account yet (`split_unavailable`), an order below 10 USD
 
 ## Install
 1. Back office > Modules > Module Manager > **Upload a module** > `blokbay-crypto-tickets-prestashop.zip` (folder `blokbaytickets`).
-2. **Configure**: keys (empty = those of the Blokbay crypto payments module `blokbay`), main wallet, what to do when an order cannot be split.
+2. **Configure**: click **Connect with Blokbay** (or start with just a wallet and an email): keys and webhook are set up for you; with the Blokbay crypto payments module or another Blokbay module already connected this page shows the status of that account and the keys are shared (API keys by hand under Advanced settings). Then the main wallet, what to do when an order cannot be split.
 3. Webhook: one URL per Blokbay account. With the `blokbay` module keep its URL; otherwise set the URL shown on the module page.
 4. Add the shares of each ticket or event product.
 

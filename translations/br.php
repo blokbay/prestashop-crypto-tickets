@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: o pagamento não corresponde a este pedido (valor ou carteiras). Verifique na sua conta Blokbay; o pedido não foi alterado.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: este pedido não é dividido automaticamente (%1$s). O pagamento vai inteiro para a carteira da sua conta Blokbay; pague você estas partes: %2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'A Blokbay aceita preços em %2$s. Esta loja trabalha em %1$s, então o método de pagamento fica oculto no checkout.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Conecte sua conta Blokbay: até lá o método de pagamento fica oculto no checkout.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'Divisão de ingressos em cripto';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'Divisão de ingressos em cripto: as partes não foram salvas.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'Ingressos em cripto';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'Não dividido automaticamente (%s): o pagamento foi inteiro para a carteira da sua conta Blokbay. Pague você estas partes:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Uma URL de webhook por conta Blokbay: mantenha a URL do módulo de pagamentos em cripto da Blokbay (%s). Os pagamentos deste módulo também são lidos dela.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'Só os últimos %d pedidos são contados: escolha um período mais curto.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'Abra sua conta com seu e-mail (sem documentos), adicione sua carteira, crie as chaves em "Pagamentos no seu site" e cole abaixo a chave secreta, a chave pública e o segredo de assinatura do webhook.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'Abrir as definições de %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'Opcional. Produtos com o mesmo nome de evento são somados juntos no resumo (por exemplo, o ingresso comum e o VIP de um show).';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'Pedidos';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'Organizador';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'Dividido no momento do pagamento:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'Receber o pagamento inteiro na carteira da minha conta Blokbay e listar no pedido as partes a pagar';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'Não foi possível criar o pagamento em cripto para este pedido. Tente de novo ou escolha outro método.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = 'Este módulo usa a ligação à Blokbay de outro módulo Blokbay (%s): ligue ou volte a ligar a sua conta lá, uma só vez para todos.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'Este pedido não pode ser pago em cripto. Escolha outro método de pagamento.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'Ingressos';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'Ingressos, pedido %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'Até 7 carteiras por pagamento, incluindo o organizador. Use carteiras USDC/USDT em redes EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): o mesmo endereço recebe em todas as redes. As partes são porcentagens do preço do ingresso com no máximo 2 casas decimais; juntas não podem passar de 100%.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Usando as chaves do módulo de pagamentos em cripto da Blokbay.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'Carteira (EVM, 0x...)';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Segredo de assinatura do webhook';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'Quando um pedido não pode ser dividido automaticamente';

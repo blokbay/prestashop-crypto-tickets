@@ -23,7 +23,6 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b5
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: 결제가 이 주문과 일치하지 않습니다(금액 또는 지갑). Blokbay 계정에서 확인하세요. 주문은 변경되지 않았습니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: 이 주문은 자동으로 분배되지 않습니다(%1$s). 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갑니다. 다음 몫은 직접 지급하세요: %2$s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay는 %2$s 가격을 지원합니다. 이 스토어는 %1$s를 사용하므로 결제 단계에서 이 결제 수단이 표시되지 않습니다.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Blokbay 계정을 연결하세요. 그전까지는 결제 단계에서 이 결제 수단이 표시되지 않습니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = '암호화폐 티켓 수익 분배';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = '암호화폐 티켓 수익 분배: 분배율이 저장되지 않았습니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = '암호화폐 티켓';
@@ -48,7 +47,7 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e66
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = '자동으로 분배되지 않음(%s): 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갔습니다. 다음 몫은 직접 지급하세요:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Blokbay 계정당 웹훅 URL은 하나입니다. Blokbay 암호화폐 결제 모듈의 URL(%s)을 그대로 두세요. 이 모듈의 결제도 그곳에서 읽습니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = '최근 %d건의 주문만 집계됩니다. 더 짧은 기간을 선택하세요.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = '이메일로 계정을 만들고(서류 불필요), 지갑을 추가한 다음 "내 사이트 결제"에서 키를 만들어 아래에 비밀 키, 공개 키, 웹훅 서명 비밀값을 붙여 넣으세요.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_bb4ccf2e4dd67b05a20c1655e881cdbe'] = '%s 설정 열기';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = '선택 사항. 이벤트 이름이 같은 상품은 요약에서 함께 집계됩니다(예: 같은 콘서트의 일반 티켓과 VIP 티켓).';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = '주문';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = '주최자';
@@ -80,11 +79,11 @@ $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86f
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = '결제 시 분배됨:';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = '결제 금액 전액을 내 Blokbay 계정 지갑으로 받고 지급할 몫을 주문에 표시';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = '이 주문의 암호화폐 결제를 만들 수 없습니다. 다시 시도하거나 다른 방법을 선택하세요.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f027d2032df7e3fd5ea1f47f368eec98'] = '이 모듈은 다른 Blokbay 모듈(%s)의 Blokbay 연결을 사용합니다. 계정은 그곳에서 한 번만 연결하거나 다시 연결하면 모든 모듈에 적용됩니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = '이 주문은 암호화폐로 결제할 수 없습니다. 다른 결제 수단을 선택하세요.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = '티켓';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = '티켓, 주문 %s';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = '결제당 주최자를 포함해 최대 7개의 지갑. EVM 네트워크(Ethereum, Polygon, BNB Chain, Base, Arbitrum)의 USDC/USDT 지갑을 사용하세요. 같은 주소로 모든 네트워크에서 받을 수 있습니다. 분배율은 티켓 가격의 퍼센트이며 소수점 둘째 자리까지 가능하고, 합계가 100%를 넘을 수 없습니다.';
-$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Blokbay 암호화폐 결제 모듈의 키를 사용 중입니다.';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = '지갑(EVM, 0x...)';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = '웹훅 서명 비밀 값';
 $_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = '주문을 자동으로 분배할 수 없을 때';
