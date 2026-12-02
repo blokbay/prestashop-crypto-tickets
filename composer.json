@@ -1,6 +1,6 @@
 {
     "name": "blokbay/prestashop-crypto-tickets",
-    "description": "Crypto event tickets for PrestaShop by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
+    "description": "Decentralized Crypto Payment Gateway. Crypto event tickets for PrestaShop by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
     "type": "prestashop-module",
     "license": "MIT",
     "keywords": [
