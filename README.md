@@ -1,5 +1,7 @@
 # Blokbay Crypto Tickets and Revenue Split for PrestaShop (1.7.6 to 9.x)
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 Sell event tickets for USDT or USDC and split the revenue at the moment of payment between the organizer, the venue and other partners. A public contract pays every share straight to each wallet in the same transaction: Blokbay never holds the money and withholds 1% of each payment (every wallet receives its share minus the same 1%). No monthly fee, no documents to send.
