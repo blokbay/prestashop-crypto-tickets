@@ -1,0 +1,108 @@
+<?php
+
+/**
+ * Blokbay Crypto Tickets and Revenue Split for PrestaShop.
+ *
+ * @author    Blokbay <mail@blokbay.com>
+ * @copyright 2026 Blokbay
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8484b700ae6842e18933b0fa0e763907'] = '%s выплачено при оплате';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f5df888c58216bc7bfcb5d7a35d10ef6'] = '%s выплатить самому';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_81b9867f4723e567419fdc434755a8e3'] = '%s%% (остаток)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_13c6aefb053ca8ffa36ec8cb6d5b75c3'] = 'Адрес API';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b1c94ca2fbc3e78fc30069c8d0f01680'] = 'Всё время';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b2f40690858b404ed10e62bdf422c704'] = 'Сумма';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_edd0c615d768403d0ff725df78b39647'] = 'Автоматическое разделение на твоём аккаунте Blokbay пока не включено: заказы оплачиваются целиком на кошелёк твоего аккаунта Blokbay, а в каждом заказе указаны доли, которые нужно выплатить самому. Доли можно настроить уже сейчас; они начнут применяться, как только разделение будет включено.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46c34f22da8fb38a8776ba5b03cd8d92'] = 'Blokbay Crypto Tickets and Revenue Split';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4c73169ecc964a1e8d68d3d62d400e2c'] = 'Blokbay Crypto Tickets: оплачено в %1$s в сети %2$s, транзакция %3$s.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e8b97f2c9d1b623609b4add1e57bbaf0'] = 'Blokbay Crypto Tickets: оплачено в %1$s в сети %2$s, транзакция %3$s. Доли выплачены: %4$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b511f3f'] = 'Blokbay Crypto Tickets: криптоплатёж не был выполнен вовремя.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: платёж не соответствует этому заказу (сумма или кошельки). Проверь его в аккаунте Blokbay; заказ не изменён.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: этот заказ не разделяется автоматически (%1$s). Платёж целиком поступает на кошелёк твоего аккаунта Blokbay; выплати эти доли сам: %2$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay принимает цены в %2$s. Этот магазин работает в %1$s, поэтому способ оплаты скрыт при оформлении заказа.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Подключи аккаунт Blokbay: до этого способ оплаты скрыт при оформлении заказа.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'Разделение выручки от билетов в крипте';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'Разделение выручки от билетов в крипте: доли не сохранены.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'Билеты за криптовалюту';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9e5853a51e4fa3e010d87583ef791dbc'] = 'Билеты за криптовалюту: выручка и доли по мероприятиям';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_441551deb8996aeee5bf7229ad00f13a'] = 'Не предлагать этот способ оплаты для такого заказа';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eaaf7a4cc15497916d98153e0f6e1a79'] = 'Каждый проданный билет делится в момент оплаты: каждый кошелёк сразу получает свою долю за вычетом одинаковой комиссии Blokbay 1%. Организатор получает то, что остаётся после партнёров. Оставь всё пустым, чтобы получать всю цену на основной кошелёк.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7dce122004969d56ae2e0245cb754d35'] = 'Изменить';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ac0837e3af14a087f7a6764cb8c60860'] = 'Пусто = основной кошелёк магазина';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a4ecfc70574394990cf17bd83df499f7'] = 'Мероприятие';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eae5732144a80c403ac84b70b297c965'] = 'Например: разделение ещё не включено на аккаунте, заказ меньше 10 USD, доля меньше 1 USD или больше 7 кошельков в одной корзине.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1b80c44d9f038ef3b793c32a6ce26a46'] = 'В Blokbay (Платежи на вашем сайте) укажите URL вебхука: %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_53a7095aa36aca98d50c54066e4ceb21'] = 'Последние 12 месяцев';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2557491405dd96ce43f55a3133cfd1fe'] = 'Последние 30 дней';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a369a30db898552a1967dc4030dc4d5f'] = 'Последние 90 дней';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7b627738d0b71380decb99cc00e9af46'] = 'Оставь как есть.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0c727987694beba0b4f0d78039047510'] = 'Оставьте три ключа пустыми, чтобы использовать ключи, уже сохранённые в модуле криптоплатежей Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_09431c64d17f7f2a7ad8c34f54e690e3'] = 'Основной кошелёк';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_49ee3087348e8d44e1feda1917443987'] = 'Имя';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5619c985a94a5dd59391677deb1cb1f6'] = 'Название основного кошелька';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8f0fa9e25ae66ccbfbcc3d2c5e8e4500'] = 'За этот период оплаченных заказов билетов пока нет.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e6628a5d'] = 'Ни у одного билета или мероприятия пока нет долей.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'Не разделено автоматически (%s): платёж целиком поступил на кошелёк твоего аккаунта Blokbay. Выплати эти доли сам:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Один URL вебхука на аккаунт Blokbay: оставьте URL модуля криптоплатежей Blokbay (%s). Платежи этого модуля тоже считываются оттуда.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'Учитываются только последние %d заказов: выбери период покороче.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'Открой аккаунт по email (без документов), добавь кошелёк, создай ключи в разделе «Платежи на твоём сайте», затем вставь ниже секретный ключ, публичный ключ и секрет подписи вебхука.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'Необязательно. Товары с одинаковым названием мероприятия учитываются вместе в сводке (например, обычный и VIP-билет одного концерта).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'Заказы';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'Организатор';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_39a54b8f76795063f38485b24e0fef71'] = 'Оплачено целиком на кошелёк твоего аккаунта Blokbay (у этих билетов нет партнёров).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_3d9364c1665e44c993b22790f98cf7f5'] = 'Оплаченные заказы способом «Билеты за криптовалюту». Доли указаны за вычетом комиссии 1%. «Выплачено при оплате» поступило сразу на кошелёк, когда покупатель заплатил; «Выплатить самому» целиком получил кошелёк твоего аккаунта Blokbay, потому что заказ нельзя было разделить.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e0f157a09c98019af57f7bcd8056df0f'] = 'Партнёр %d';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ba9cf5243cd9e8888a3168ca88beb12d'] = 'Партнёр %d (площадка, соорганизатор, артист...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f2286209e176699d3367237e0efa5a6d'] = 'Оплати со своего кошелька или с биржи.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46fccfb2a4f5f6101ee0b149000ec41f'] = 'Оплатить криптовалютой (USDT, USDC)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1901606ea069a83dc7beea17881ef95a'] = 'Период';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dd48f8eb45336e41b9bceec90dc96473'] = 'Тарифы: 1% с платежа, без фиксированных расходов. Каждый кошелёк получает свою долю за вычетом одинаковых 1%. Разделённые платежи проводятся в USDC или USDT в сетях EVM; заказы без партнёров можно оплатить и другими монетами, включёнными в твоём аккаунте Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_deb10517653c255364175796ace3553f'] = 'Товар';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_97f08a40f22a625d0cbfe03db3349108'] = 'ID товара';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e4000a1cbe889f868f82b1b177936841'] = 'Товар не найден.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ed6445336472aef39084720adcf903b9'] = 'Публичный ключ';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5d6103b662f41b07e10687f03aca8fdc'] = 'Получатель';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1063e38cb53d94d386f21227fcd84717'] = 'Убрать';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_87345944000cea8ba0da40c4ae5cf565'] = 'Удалить доли ваших мероприятий и настройки? Ваши заказы не удаляются.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_54358a914f51e1af19df8520159fe607'] = 'Выручка';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c9cc8cce247e49bae79f15173ce97354'] = 'Сохранить';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6b2bed9c2c8c8248278917caae31ea82'] = 'Сохранён. Оставь пустым, чтобы не менять.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_952bf87c967660b7bbd4e1eb08cefc92'] = 'Секретный ключ';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c3982d696b801b4433f1a94a504ed044'] = 'Продавай билеты на мероприятия за криптовалюту (USDT, USDC). В момент оплаты публичный контракт переводит каждую долю сразу на кошельки организатора, площадки и других партнёров. 1% с платежа, без фиксированных расходов, Blokbay никогда не держит деньги.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f4f70727dc34561dfde1a3c529b6205c'] = 'Настройки';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Настройки сохранены.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_747f7876e18f223529de1816428b040a'] = 'Доля (%)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d272c069ec4cbb05fe03c3ff588a12e2'] = 'Доли';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86fd0f6d'] = 'Показать';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'Разделено в момент оплаты:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'Принять платёж целиком на кошелёк моего аккаунта Blokbay и указать в заказе доли к выплате';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'Не удалось создать криптоплатёж для этого заказа. Попробуй ещё раз или выбери другой способ.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'Этот заказ нельзя оплатить криптовалютой. Выбери другой способ оплаты.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'Билеты';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'Билеты, заказ %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'До 7 кошельков в одном платеже, включая организатора. Используй кошельки USDC/USDT в сетях EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): один и тот же адрес принимает платежи во всех сетях. Доли указываются в процентах от цены билета, не более 2 знаков после запятой; вместе они не могут превышать 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Используются ключи модуля криптоплатежей Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'Кошелёк (EVM, 0x...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Секрет подписи webhook';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'Если заказ нельзя разделить автоматически';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2bf2c955eac59021012c6382dc1a4566'] = 'Твой кошелёк EVM (0x...), лучше тот же, что указан в твоём аккаунте Blokbay. Он получает долю организатора, если у мероприятия нет кошелька организатора, а также доставку, сборы и товары без долей.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_08fb06deb4f1265b36ce1bb78273c0f1'] = 'доля меньше 1 USD (или эквивалента)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4b233e60aefbdcab387f6140a5ce155e'] = 'кошелёк заблокирован эмитентом монеты';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_355dbe0909684d008e407eb041f2172d'] = 'не более 6 партнёров помимо организатора.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8b01792122032762a12110024a55b024'] = 'автоматическое разделение на твоём аккаунте Blokbay пока не включено';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d4d44bf5b248add6d3a15d0e9ffc58f2'] = 'больше 7 кошельков в одном заказе';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_cecc4d4a26c587c05903f58e5c6f06f2'] = 'основной кошелёк не указан в настройках оплаты';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6025eb71008ba60fb760d7e652f2e76c'] = 'сумма заказа меньше 10 USD (или эквивалента)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8ffeedad9189faefd7c961aec29be494'] = 'остаток за вычетом комиссии 1%';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9c7e08abe1299fe0f9c5f895e7928880'] = 'один и тот же кошелёк указан дважды.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_254f60ee71d679beae9b5c6ee08dc599'] = 'доля должна быть процентом больше 0 и меньше 100, не более 2 знаков после запятой.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1141b1a567b45471dbdbdca6cc538526'] = 'доли партнёров в сумме превышают 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_839899ec3b6b0a2205389eed0b8b9bb2'] = 'Blokbay отклонил разделение';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_271df306fd86ba3117f1fb78e36c81a2'] = 'в адресе кошелька опечатка (неверная контрольная сумма): скопируй его заново из приложения кошелька.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7a0775a3dd1b806d3a15ce4b91439bf3'] = 'кошелёк не указан.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fdd43fa113f2292b679a1c2af8a44f5e'] = 'весь заказ идёт на один кошелёк, который не является основным';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0503a0aa35a1ef26e603aa0f5b3b39b5'] = 'это не адрес кошелька EVM (0x и 40 символов).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_807c721e8bf5a84e45970d5c0c09ff8f'] = 'недопустимое значение.';

@@ -1,0 +1,108 @@
+<?php
+
+/**
+ * Blokbay Crypto Tickets and Revenue Split for PrestaShop.
+ *
+ * @author    Blokbay <mail@blokbay.com>
+ * @copyright 2026 Blokbay
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8484b700ae6842e18933b0fa0e763907'] = '%s dibayar saat pembayaran';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f5df888c58216bc7bfcb5d7a35d10ef6'] = '%s harus kamu bayar';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_81b9867f4723e567419fdc434755a8e3'] = '%s%% (sisanya)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_13c6aefb053ca8ffa36ec8cb6d5b75c3'] = 'Alamat API';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b1c94ca2fbc3e78fc30069c8d0f01680'] = 'Semua';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b2f40690858b404ed10e62bdf422c704'] = 'Nominal';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_edd0c615d768403d0ff725df78b39647'] = 'Pembagian otomatis belum aktif di akun Blokbay kamu: pesanan dibayar penuh ke wallet akun Blokbay kamu dan setiap pesanan mencantumkan bagian yang harus kamu bayar sendiri. Kamu bisa mengatur bagian sekarang; bagian itu dipakai begitu pembagian aktif.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46c34f22da8fb38a8776ba5b03cd8d92'] = 'Blokbay Crypto Tickets and Revenue Split';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4c73169ecc964a1e8d68d3d62d400e2c'] = 'Blokbay Crypto Tickets: dibayar dengan %1$s di %2$s, transaksi %3$s.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e8b97f2c9d1b623609b4add1e57bbaf0'] = 'Blokbay Crypto Tickets: dibayar dengan %1$s di %2$s, transaksi %3$s. Bagian dibayarkan ke: %4$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b511f3f'] = 'Blokbay Crypto Tickets: pembayaran kripto tidak dilakukan tepat waktu.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: pembayaran tidak cocok dengan pesanan ini (jumlah atau wallet). Periksa di akun Blokbay kamu; pesanan tidak diubah.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: pesanan ini tidak dibagi otomatis (%1$s). Seluruh pembayaran masuk ke wallet akun Blokbay kamu; bayar sendiri bagian-bagian ini: %2$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay menerima harga dalam %2$s. Toko ini memakai %1$s, jadi metode pembayaran disembunyikan saat checkout.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Hubungkan akun Blokbay kamu: sampai saat itu metode pembayaran disembunyikan saat checkout.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'Pembagian tiket kripto';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'Pembagian tiket kripto: bagian tidak disimpan.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'Tiket kripto';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9e5853a51e4fa3e010d87583ef791dbc'] = 'Tiket kripto: pendapatan dan bagian per acara';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_441551deb8996aeee5bf7229ad00f13a'] = 'Jangan tawarkan metode pembayaran ini untuk pesanan tersebut';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eaaf7a4cc15497916d98153e0f6e1a79'] = 'Setiap tiket yang terjual dibagi saat pembayaran: setiap wallet langsung menerima bagiannya, dikurangi biaya Blokbay yang sama sebesar 1%. Penyelenggara menerima sisa setelah bagian mitra. Biarkan semuanya kosong untuk menerima seluruh harga di wallet utama.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7dce122004969d56ae2e0245cb754d35'] = 'Ubah';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ac0837e3af14a087f7a6764cb8c60860'] = 'Kosong = wallet utama toko';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a4ecfc70574394990cf17bd83df499f7'] = 'Acara';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eae5732144a80c403ac84b70b297c965'] = 'Misalnya: pembagian belum aktif di akun, pesanan di bawah 10 USD, bagian di bawah 1 USD, atau lebih dari 7 wallet dalam satu keranjang.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1b80c44d9f038ef3b793c32a6ce26a46'] = 'Di Blokbay (Pembayaran di situsmu) atur URL webhook ke: %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_53a7095aa36aca98d50c54066e4ceb21'] = '12 bulan terakhir';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2557491405dd96ce43f55a3133cfd1fe'] = '30 hari terakhir';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a369a30db898552a1967dc4030dc4d5f'] = '90 hari terakhir';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7b627738d0b71380decb99cc00e9af46'] = 'Biarkan seperti ini.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0c727987694beba0b4f0d78039047510'] = 'Kosongkan ketiga kunci untuk memakai kunci yang sudah tersimpan di modul pembayaran kripto Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_09431c64d17f7f2a7ad8c34f54e690e3'] = 'Wallet utama';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_49ee3087348e8d44e1feda1917443987'] = 'Nama';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5619c985a94a5dd59391677deb1cb1f6'] = 'Nama wallet utama';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8f0fa9e25ae66ccbfbcc3d2c5e8e4500'] = 'Belum ada pesanan tiket yang dibayar pada periode ini.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e6628a5d'] = 'Belum ada produk tiket atau acara yang punya bagian.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'Tidak dibagi otomatis (%s): seluruh pembayaran masuk ke wallet akun Blokbay kamu. Bayar sendiri bagian-bagian ini:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Satu URL webhook per akun Blokbay: pertahankan URL modul pembayaran kripto Blokbay (%s). Pembayaran modul ini juga dibaca dari sana.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'Hanya %d pesanan terakhir yang dihitung: pilih periode yang lebih pendek.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'Buka akun dengan email kamu (tanpa dokumen), tambahkan wallet, buat kunci di "Pembayaran di situsmu", lalu tempel kunci rahasia, kunci publik, dan rahasia tanda tangan webhook di bawah.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'Opsional. Produk dengan nama acara yang sama dihitung bersama di ringkasan (misalnya tiket biasa dan tiket VIP satu konser).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'Pesanan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'Penyelenggara';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_39a54b8f76795063f38485b24e0fef71'] = 'Dibayar penuh ke wallet akun Blokbay kamu (tiket ini tidak punya mitra).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_3d9364c1665e44c993b22790f98cf7f5'] = 'Pesanan yang dibayar dengan metode "Tiket kripto". Bagian sudah dikurangi biaya 1%. "Dibayar saat pembayaran" langsung masuk ke wallet ketika pembeli membayar; "Harus kamu bayar" diterima penuh oleh wallet akun Blokbay kamu karena pesanan tidak bisa dibagi.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e0f157a09c98019af57f7bcd8056df0f'] = 'Mitra %d';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ba9cf5243cd9e8888a3168ca88beb12d'] = 'Mitra %d (venue, co-penyelenggara, artis...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f2286209e176699d3367237e0efa5a6d'] = 'Bayar dari wallet kamu atau dari exchange.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46fccfb2a4f5f6101ee0b149000ec41f'] = 'Bayar dengan kripto (USDT, USDC)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1901606ea069a83dc7beea17881ef95a'] = 'Periode';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dd48f8eb45336e41b9bceec90dc96473'] = 'Harga: 1% per pembayaran, tanpa biaya tetap. Setiap wallet menerima bagiannya dikurangi 1% yang sama. Pembayaran yang dibagi dilakukan dengan USDC atau USDT di jaringan EVM; pesanan tanpa mitra juga bisa dibayar dengan koin lain yang aktif di akun Blokbay kamu.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_deb10517653c255364175796ace3553f'] = 'Produk';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_97f08a40f22a625d0cbfe03db3349108'] = 'ID produk';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e4000a1cbe889f868f82b1b177936841'] = 'Produk tidak ditemukan.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ed6445336472aef39084720adcf903b9'] = 'Kunci publik';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5d6103b662f41b07e10687f03aca8fdc'] = 'Penerima';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1063e38cb53d94d386f21227fcd84717'] = 'Hapus';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_87345944000cea8ba0da40c4ae5cf565'] = 'Hapus bagian acara-acaramu dan pengaturannya? Pesananmu tidak dihapus.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_54358a914f51e1af19df8520159fe607'] = 'Pendapatan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c9cc8cce247e49bae79f15173ce97354'] = 'Simpan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6b2bed9c2c8c8248278917caae31ea82'] = 'Tersimpan. Kosongkan untuk mempertahankannya.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_952bf87c967660b7bbd4e1eb08cefc92'] = 'Kunci rahasia';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c3982d696b801b4433f1a94a504ed044'] = 'Jual tiket acara dengan kripto (USDT, USDC). Saat pembayaran, kontrak publik membayar setiap bagian langsung ke wallet penyelenggara, venue, dan mitra lain. 1% per pembayaran, tanpa biaya tetap, Blokbay tidak pernah memegang uang.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f4f70727dc34561dfde1a3c529b6205c'] = 'Pengaturan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Pengaturan disimpan.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_747f7876e18f223529de1816428b040a'] = 'Bagian (%)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d272c069ec4cbb05fe03c3ff588a12e2'] = 'Bagian';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86fd0f6d'] = 'Tampilkan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'Dibagi saat pembayaran:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'Terima pembayaran penuh di wallet akun Blokbay saya dan cantumkan bagian yang harus dibayar di pesanan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'Pembayaran kripto untuk pesanan ini tidak dapat dibuat. Coba lagi atau pilih metode lain.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'Pesanan ini tidak bisa dibayar dengan kripto. Pilih metode pembayaran lain.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'Tiket';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'Tiket, pesanan %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'Hingga 7 wallet per pembayaran, termasuk penyelenggara. Gunakan wallet USDC/USDT di jaringan EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): alamat yang sama menerima di semua jaringan. Bagian adalah persentase dari harga tiket dengan paling banyak 2 desimal; jumlahnya tidak boleh lebih dari 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Memakai kunci dari modul pembayaran kripto Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'Wallet (EVM, 0x...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Rahasia tanda tangan webhook';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'Jika pesanan tidak bisa dibagi otomatis';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2bf2c955eac59021012c6382dc1a4566'] = 'Wallet EVM kamu (0x...), sebaiknya sama dengan yang ada di akun Blokbay kamu. Wallet ini menerima bagian penyelenggara jika acara tidak punya wallet penyelenggara, ditambah ongkos kirim, biaya, dan produk tanpa bagian.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_08fb06deb4f1265b36ce1bb78273c0f1'] = 'ada bagian di bawah 1 USD (atau setaranya)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4b233e60aefbdcab387f6140a5ce155e'] = 'sebuah wallet diblokir oleh penerbit koin';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_355dbe0909684d008e407eb041f2172d'] = 'paling banyak 6 mitra selain penyelenggara.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8b01792122032762a12110024a55b024'] = 'pembagian otomatis belum aktif di akun Blokbay kamu';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d4d44bf5b248add6d3a15d0e9ffc58f2'] = 'lebih dari 7 wallet dalam satu pesanan';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_cecc4d4a26c587c05903f58e5c6f06f2'] = 'wallet utama belum diatur di pengaturan pembayaran';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6025eb71008ba60fb760d7e652f2e76c'] = 'pesanan di bawah 10 USD (atau setaranya)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8ffeedad9189faefd7c961aec29be494'] = 'sisanya, dikurangi biaya 1%';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9c7e08abe1299fe0f9c5f895e7928880'] = 'wallet yang sama muncul dua kali.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_254f60ee71d679beae9b5c6ee08dc599'] = 'bagian harus berupa persentase di atas 0 dan di bawah 100, dengan paling banyak 2 desimal.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1141b1a567b45471dbdbdca6cc538526'] = 'jumlah bagian mitra lebih dari 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_839899ec3b6b0a2205389eed0b8b9bb2'] = 'pembagian ditolak oleh Blokbay';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_271df306fd86ba3117f1fb78e36c81a2'] = 'wallet salah ketik (checksum salah): salin lagi dari aplikasi wallet.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7a0775a3dd1b806d3a15ce4b91439bf3'] = 'wallet belum diisi.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fdd43fa113f2292b679a1c2af8a44f5e'] = 'seluruh pesanan masuk ke satu wallet yang bukan wallet utama';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0503a0aa35a1ef26e603aa0f5b3b39b5'] = 'ini bukan alamat wallet EVM (0x diikuti 40 karakter).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_807c721e8bf5a84e45970d5c0c09ff8f'] = 'nilai tidak valid.';

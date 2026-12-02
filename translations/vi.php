@@ -1,0 +1,108 @@
+<?php
+
+/**
+ * Blokbay Crypto Tickets and Revenue Split for PrestaShop.
+ *
+ * @author    Blokbay <mail@blokbay.com>
+ * @copyright 2026 Blokbay
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8484b700ae6842e18933b0fa0e763907'] = '%s đã trả lúc thanh toán';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f5df888c58216bc7bfcb5d7a35d10ef6'] = '%s bạn cần tự trả';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_81b9867f4723e567419fdc434755a8e3'] = '%s%% (phần còn lại)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_13c6aefb053ca8ffa36ec8cb6d5b75c3'] = 'Địa chỉ API';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b1c94ca2fbc3e78fc30069c8d0f01680'] = 'Tất cả';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b2f40690858b404ed10e62bdf422c704'] = 'Số tiền';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_edd0c615d768403d0ff725df78b39647'] = 'Tính năng chia tự động chưa được bật trên tài khoản Blokbay của bạn: các đơn hàng được thanh toán toàn bộ vào ví tài khoản Blokbay của bạn và mỗi đơn hàng ghi rõ các phần bạn cần tự trả. Bạn có thể thiết lập tỷ lệ ngay bây giờ; chúng sẽ được dùng ngay khi tính năng chia được bật.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46c34f22da8fb38a8776ba5b03cd8d92'] = 'Blokbay Crypto Tickets and Revenue Split';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4c73169ecc964a1e8d68d3d62d400e2c'] = 'Blokbay Crypto Tickets: đã thanh toán bằng %1$s trên %2$s, giao dịch %3$s.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e8b97f2c9d1b623609b4add1e57bbaf0'] = 'Blokbay Crypto Tickets: đã thanh toán bằng %1$s trên %2$s, giao dịch %3$s. Các phần đã trả cho: %4$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b511f3f'] = 'Blokbay Crypto Tickets: khoản thanh toán bằng tiền mã hóa không được thực hiện kịp thời.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets: khoản thanh toán không khớp với đơn hàng này (số tiền hoặc ví). Hãy kiểm tra trong tài khoản Blokbay; đơn hàng không bị thay đổi.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets: đơn hàng này không được chia tự động (%1$s). Toàn bộ khoản thanh toán vào ví tài khoản Blokbay của bạn; hãy tự trả các phần sau: %2$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay chấp nhận giá bằng %2$s. Cửa hàng này dùng %1$s nên phương thức thanh toán bị ẩn khi thanh toán.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Hãy kết nối tài khoản Blokbay của bạn: cho đến lúc đó, phương thức thanh toán bị ẩn khi thanh toán.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = 'Chia doanh thu vé bằng tiền mã hóa';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = 'Chia doanh thu vé bằng tiền mã hóa: tỷ lệ chưa được lưu.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = 'Vé bằng tiền mã hóa';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9e5853a51e4fa3e010d87583ef791dbc'] = 'Vé bằng tiền mã hóa: doanh thu và tỷ lệ chia theo sự kiện';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_441551deb8996aeee5bf7229ad00f13a'] = 'Không hiển thị phương thức thanh toán này cho đơn hàng đó';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eaaf7a4cc15497916d98153e0f6e1a79'] = 'Mỗi vé bán ra được chia ngay lúc thanh toán: mỗi ví nhận phần của mình ngay lập tức, trừ cùng mức phí Blokbay 1%. Ban tổ chức nhận phần còn lại sau các đối tác. Để trống tất cả để nhận toàn bộ giá vào ví chính.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7dce122004969d56ae2e0245cb754d35'] = 'Sửa';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ac0837e3af14a087f7a6764cb8c60860'] = 'Để trống = ví chính của cửa hàng';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a4ecfc70574394990cf17bd83df499f7'] = 'Sự kiện';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eae5732144a80c403ac84b70b297c965'] = 'Ví dụ: tính năng chia chưa bật trên tài khoản, đơn hàng dưới 10 USD, một phần dưới 1 USD hoặc hơn 7 ví trong một giỏ hàng.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1b80c44d9f038ef3b793c32a6ce26a46'] = 'Trong Blokbay (Thanh toán trên trang của bạn), đặt URL webhook là: %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_53a7095aa36aca98d50c54066e4ceb21'] = '12 tháng qua';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2557491405dd96ce43f55a3133cfd1fe'] = '30 ngày qua';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a369a30db898552a1967dc4030dc4d5f'] = '90 ngày qua';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7b627738d0b71380decb99cc00e9af46'] = 'Giữ nguyên.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0c727987694beba0b4f0d78039047510'] = 'Để trống ba khóa để dùng các khóa đã lưu trong mô-đun thanh toán crypto Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_09431c64d17f7f2a7ad8c34f54e690e3'] = 'Ví chính';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_49ee3087348e8d44e1feda1917443987'] = 'Tên';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5619c985a94a5dd59391677deb1cb1f6'] = 'Tên ví chính';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8f0fa9e25ae66ccbfbcc3d2c5e8e4500'] = 'Chưa có đơn hàng vé nào được thanh toán trong khoảng thời gian này.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e6628a5d'] = 'Chưa có sản phẩm vé hoặc sự kiện nào có phần chia.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = 'Không được chia tự động (%s): toàn bộ khoản thanh toán đã vào ví tài khoản Blokbay của bạn. Hãy tự trả các phần sau:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Mỗi tài khoản Blokbay chỉ có một URL webhook: giữ URL của mô-đun thanh toán crypto Blokbay (%s). Các thanh toán của mô-đun này cũng được đọc từ đó.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = 'Chỉ tính %d đơn hàng gần nhất: hãy chọn khoảng thời gian ngắn hơn.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'Mở tài khoản bằng email (không cần giấy tờ), thêm ví, tạo khóa trong "Thanh toán trên trang của bạn", rồi dán khóa bí mật, khóa công khai và khóa bí mật ký webhook vào bên dưới.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = 'Tùy chọn. Các sản phẩm có cùng tên sự kiện được tính chung trong bản tóm tắt (ví dụ vé thường và vé VIP của một buổi hòa nhạc).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = 'Đơn hàng';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = 'Ban tổ chức';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_39a54b8f76795063f38485b24e0fef71'] = 'Đã thanh toán toàn bộ vào ví tài khoản Blokbay của bạn (vé này không có đối tác).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_3d9364c1665e44c993b22790f98cf7f5'] = 'Các đơn hàng đã thanh toán bằng phương thức "Vé bằng tiền mã hóa". Các phần là số tiền ròng sau phí 1%. "Đã trả lúc thanh toán" vào thẳng ví khi người mua thanh toán; "Bạn cần tự trả" được ví tài khoản Blokbay của bạn nhận toàn bộ vì đơn hàng không thể chia.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e0f157a09c98019af57f7bcd8056df0f'] = 'Đối tác %d';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ba9cf5243cd9e8888a3168ca88beb12d'] = 'Đối tác %d (địa điểm, đồng tổ chức, nghệ sĩ...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f2286209e176699d3367237e0efa5a6d'] = 'Thanh toán từ ví của bạn hoặc từ sàn giao dịch.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46fccfb2a4f5f6101ee0b149000ec41f'] = 'Thanh toán bằng tiền mã hóa (USDT, USDC)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1901606ea069a83dc7beea17881ef95a'] = 'Khoảng thời gian';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dd48f8eb45336e41b9bceec90dc96473'] = 'Phí: 1% mỗi giao dịch, không chi phí cố định. Mỗi ví nhận phần của mình trừ cùng mức 1%. Thanh toán được chia dùng USDC hoặc USDT trên các mạng EVM; đơn hàng không có đối tác cũng có thể thanh toán bằng các đồng tiền khác đã bật trong tài khoản Blokbay của bạn.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_deb10517653c255364175796ace3553f'] = 'Sản phẩm';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_97f08a40f22a625d0cbfe03db3349108'] = 'ID sản phẩm';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e4000a1cbe889f868f82b1b177936841'] = 'Không tìm thấy sản phẩm.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ed6445336472aef39084720adcf903b9'] = 'Khóa công khai';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5d6103b662f41b07e10687f03aca8fdc'] = 'Người nhận';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1063e38cb53d94d386f21227fcd84717'] = 'Gỡ bỏ';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_87345944000cea8ba0da40c4ae5cf565'] = 'Xóa phần chia của các sự kiện và cài đặt? Đơn hàng của bạn không bị xóa.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_54358a914f51e1af19df8520159fe607'] = 'Doanh thu';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c9cc8cce247e49bae79f15173ce97354'] = 'Lưu';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6b2bed9c2c8c8248278917caae31ea82'] = 'Đã lưu. Để trống để giữ nguyên.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_952bf87c967660b7bbd4e1eb08cefc92'] = 'Khóa bí mật';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c3982d696b801b4433f1a94a504ed044'] = 'Bán vé sự kiện bằng tiền mã hóa (USDT, USDC). Lúc thanh toán, một hợp đồng công khai trả từng phần thẳng vào ví của ban tổ chức, địa điểm và các đối tác khác. 1% mỗi giao dịch, không chi phí cố định, Blokbay không bao giờ giữ tiền.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f4f70727dc34561dfde1a3c529b6205c'] = 'Cài đặt';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Đã lưu cài đặt.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_747f7876e18f223529de1816428b040a'] = 'Tỷ lệ (%)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d272c069ec4cbb05fe03c3ff588a12e2'] = 'Tỷ lệ';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86fd0f6d'] = 'Hiển thị';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = 'Đã chia lúc thanh toán:';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = 'Nhận toàn bộ khoản thanh toán vào ví tài khoản Blokbay của tôi và ghi các phần cần trả vào đơn hàng';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'Không thể tạo thanh toán bằng tiền mã hóa cho đơn hàng này. Vui lòng thử lại hoặc chọn phương thức khác.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'Đơn hàng này không thể thanh toán bằng tiền mã hóa. Vui lòng chọn phương thức thanh toán khác.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'Vé';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'Vé, đơn hàng %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = 'Tối đa 7 ví mỗi giao dịch, kể cả ban tổ chức. Hãy dùng ví USDC/USDT trên các mạng EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): cùng một địa chỉ nhận được trên mọi mạng. Tỷ lệ là phần trăm giá vé, tối đa 2 chữ số thập phân; tổng cộng không được vượt quá 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Đang dùng các khóa của mô-đun thanh toán crypto Blokbay.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'Ví (EVM, 0x...)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Mã bí mật ký webhook';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = 'Khi đơn hàng không thể chia tự động';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2bf2c955eac59021012c6382dc1a4566'] = 'Ví EVM của bạn (0x...), tốt nhất là ví đã đặt trong tài khoản Blokbay. Ví này nhận phần của ban tổ chức khi sự kiện không có ví ban tổ chức, cùng với phí vận chuyển, phụ phí và các sản phẩm không có tỷ lệ chia.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_08fb06deb4f1265b36ce1bb78273c0f1'] = 'có phần dưới 1 USD (hoặc tương đương)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4b233e60aefbdcab387f6140a5ce155e'] = 'một ví bị tổ chức phát hành đồng tiền chặn';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_355dbe0909684d008e407eb041f2172d'] = 'tối đa 6 đối tác ngoài ban tổ chức.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8b01792122032762a12110024a55b024'] = 'tính năng chia tự động chưa được bật trên tài khoản Blokbay của bạn';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d4d44bf5b248add6d3a15d0e9ffc58f2'] = 'hơn 7 ví trong một đơn hàng';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_cecc4d4a26c587c05903f58e5c6f06f2'] = 'chưa đặt ví chính trong cài đặt thanh toán';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6025eb71008ba60fb760d7e652f2e76c'] = 'đơn hàng dưới 10 USD (hoặc tương đương)';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8ffeedad9189faefd7c961aec29be494'] = 'phần còn lại, trừ phí 1%';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9c7e08abe1299fe0f9c5f895e7928880'] = 'cùng một ví xuất hiện hai lần.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_254f60ee71d679beae9b5c6ee08dc599'] = 'tỷ lệ phải là phần trăm lớn hơn 0 và nhỏ hơn 100, tối đa 2 chữ số thập phân.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1141b1a567b45471dbdbdca6cc538526'] = 'tổng tỷ lệ của các đối tác vượt quá 100%.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_839899ec3b6b0a2205389eed0b8b9bb2'] = 'Blokbay đã từ chối việc chia';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_271df306fd86ba3117f1fb78e36c81a2'] = 'ví bị gõ sai (checksum không đúng): hãy sao chép lại từ ứng dụng ví.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7a0775a3dd1b806d3a15ce4b91439bf3'] = 'thiếu ví.';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fdd43fa113f2292b679a1c2af8a44f5e'] = 'toàn bộ đơn hàng vào một ví duy nhất không phải ví chính';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0503a0aa35a1ef26e603aa0f5b3b39b5'] = 'đây không phải địa chỉ ví EVM (0x theo sau là 40 ký tự).';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_807c721e8bf5a84e45970d5c0c09ff8f'] = 'giá trị không hợp lệ.';

@@ -1,0 +1,108 @@
+<?php
+
+/**
+ * Blokbay Crypto Tickets and Revenue Split for PrestaShop.
+ *
+ * @author    Blokbay <mail@blokbay.com>
+ * @copyright 2026 Blokbay
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8484b700ae6842e18933b0fa0e763907'] = '%s 支払い時に分配済み';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f5df888c58216bc7bfcb5d7a35d10ef6'] = '%s 自分で支払う分';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_81b9867f4723e567419fdc434755a8e3'] = '%s%%（残り）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_13c6aefb053ca8ffa36ec8cb6d5b75c3'] = 'API のアドレス';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b1c94ca2fbc3e78fc30069c8d0f01680'] = 'すべて';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b2f40690858b404ed10e62bdf422c704'] = '金額';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_edd0c615d768403d0ff725df78b39647'] = 'お使いの Blokbay アカウントでは自動分配がまだ有効になっていません。注文は全額 Blokbay アカウントのウォレットに支払われ、各注文にはご自身で支払う分配分が表示されます。分配率は今すぐ設定でき、自動分配が有効になり次第使われます。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46c34f22da8fb38a8776ba5b03cd8d92'] = 'Blokbay Crypto Tickets and Revenue Split';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4c73169ecc964a1e8d68d3d62d400e2c'] = 'Blokbay Crypto Tickets：%2$s 上で %1$s により支払い済み、トランザクション %3$s。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e8b97f2c9d1b623609b4add1e57bbaf0'] = 'Blokbay Crypto Tickets：%2$s 上で %1$s により支払い済み、トランザクション %3$s。分配先：%4$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9d48fbba7f245cbc867bd25f5b511f3f'] = 'Blokbay Crypto Tickets：暗号資産決済が期限内に行われませんでした。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fbf60b09f6c73d8903cfad6f60771ece'] = 'Blokbay Crypto Tickets：支払いがこの注文と一致しません（金額またはウォレット）。Blokbay アカウントで確認してください。注文は変更されていません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e46a2a39ce0fba8d531b5202d535a263'] = 'Blokbay Crypto Tickets：この注文は自動では分配されません（%1$s）。支払いは全額 Blokbay アカウントのウォレットに入ります。以下の分配分はご自身で支払ってください：%2$s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_52e2cb196d7fa92bb9c9d8965cd4388b'] = 'Blokbay は %2$s の価格に対応しています。このストアは %1$s を使っているため、決済方法はチェックアウトに表示されません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1fd7f32fa2e8a7de15dee27cb628df03'] = 'Blokbay アカウントを接続してください。接続するまで決済方法はチェックアウトに表示されません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f70ee448ac1278241c4dfb904d73a2ed'] = '暗号資産チケットの売上分配';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_749107164bc57b670c1077045ab80be6'] = '暗号資産チケットの売上分配：分配率は保存されませんでした。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fb810427ae43bc44794c725570400feb'] = '暗号資産チケット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9e5853a51e4fa3e010d87583ef791dbc'] = '暗号資産チケット：イベント別の売上と分配';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_441551deb8996aeee5bf7229ad00f13a'] = 'その注文ではこの決済方法を表示しない';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eaaf7a4cc15497916d98153e0f6e1a79'] = '販売されたチケットは支払い時に分配されます。各ウォレットはすぐに自分の分配分を受け取り、同じ 1% の Blokbay 手数料が差し引かれます。主催者はパートナーの分を除いた残りを受け取ります。すべて空欄にすると、代金全額がメインウォレットに入ります。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7dce122004969d56ae2e0245cb754d35'] = '編集';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ac0837e3af14a087f7a6764cb8c60860'] = '空欄 = ストアのメインウォレット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a4ecfc70574394990cf17bd83df499f7'] = 'イベント';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_eae5732144a80c403ac84b70b297c965'] = '例：アカウントで分配がまだ有効でない、注文が 10 USD 未満、分配分が 1 USD 未満、1 つのカートに 7 つを超えるウォレット。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1b80c44d9f038ef3b793c32a6ce26a46'] = 'Blokbay（サイトでの支払い）で Webhook URL を次のように設定してください：%s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_53a7095aa36aca98d50c54066e4ceb21'] = '過去 12 か月';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2557491405dd96ce43f55a3133cfd1fe'] = '過去 30 日';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a369a30db898552a1967dc4030dc4d5f'] = '過去 90 日';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7b627738d0b71380decb99cc00e9af46'] = 'そのままにしてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0c727987694beba0b4f0d78039047510'] = '3 つのキーを空欄にすると、Blokbay 暗号資産決済モジュールに保存済みのキーを使います。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_09431c64d17f7f2a7ad8c34f54e690e3'] = 'メインウォレット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_49ee3087348e8d44e1feda1917443987'] = '名前';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5619c985a94a5dd59391677deb1cb1f6'] = 'メインウォレットの名前';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8f0fa9e25ae66ccbfbcc3d2c5e8e4500'] = 'この期間に支払い済みのチケット注文はまだありません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_84334e84e5ef8d15b8d27c65e6628a5d'] = '分配を設定したチケットまたはイベント商品はまだありません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_b8af687e019a52875fce184db6f250e1'] = '自動では分配されませんでした（%s）：支払いは全額 Blokbay アカウントのウォレットに入りました。以下の分配分はご自身で支払ってください：';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3281b521907ebf444e548e25e9f5dcd'] = 'Blokbay アカウントごとに Webhook URL は 1 つです。Blokbay 暗号資産決済モジュールの URL（%s）のままにしてください。このモジュールの支払いもそこから読み取ります。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7848cd3f385119b381d1bab1d6543452'] = '最新の %d 件の注文のみ集計しています。期間を短くしてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6342db034995ab1ef173497fb39bfd1c'] = 'メールアドレスでアカウントを開設し（書類は不要）、ウォレットを追加して「サイトでの決済」でキーを作成し、シークレットキー、公開キー、Webhook 署名シークレットを下に貼り付けてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6f1a4fd6f5985aa527011cfd5b83736c'] = '任意。同じイベント名の商品は集計でまとめて数えます（例：同じコンサートの一般チケットと VIP チケット）。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7442e29d7d53e549b78d93c46b8cdcfc'] = '注文';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dcd46de9a3b3accf80e479e41811bc9d'] = '主催者';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_39a54b8f76795063f38485b24e0fef71'] = '全額 Blokbay アカウントのウォレットに支払われました（このチケットにはパートナーがいません）。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_3d9364c1665e44c993b22790f98cf7f5'] = '「暗号資産チケット」決済方法で支払われた注文です。分配分は 1% の手数料を差し引いた額です。「支払い時に分配済み」は購入者の支払い時に直接ウォレットに入った額、「自分で支払う分」は注文を分配できなかったため Blokbay アカウントのウォレットが全額受け取った額です。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e0f157a09c98019af57f7bcd8056df0f'] = 'パートナー %d';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ba9cf5243cd9e8888a3168ca88beb12d'] = 'パートナー %d（会場、共同主催者、アーティストなど）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f2286209e176699d3367237e0efa5a6d'] = 'ウォレットまたは取引所から支払ってください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_46fccfb2a4f5f6101ee0b149000ec41f'] = '暗号資産で支払う（USDT、USDC）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1901606ea069a83dc7beea17881ef95a'] = '期間';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_dd48f8eb45336e41b9bceec90dc96473'] = '料金：1 回の支払いにつき 1%、固定費なし。各ウォレットは同じ 1% を差し引いた分配分を受け取ります。分配する支払いは EVM ネットワーク上の USDC または USDT で行われます。パートナーのいない注文は、Blokbay アカウントで有効なほかの通貨でも支払えます。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_deb10517653c255364175796ace3553f'] = '商品';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_97f08a40f22a625d0cbfe03db3349108'] = '商品 ID';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_e4000a1cbe889f868f82b1b177936841'] = '商品が見つかりません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_ed6445336472aef39084720adcf903b9'] = '公開キー';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_5d6103b662f41b07e10687f03aca8fdc'] = '受取人';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1063e38cb53d94d386f21227fcd84717'] = '削除';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_87345944000cea8ba0da40c4ae5cf565'] = 'イベントの分配と設定を削除しますか？注文は削除されません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_54358a914f51e1af19df8520159fe607'] = '売上';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c9cc8cce247e49bae79f15173ce97354'] = '保存';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6b2bed9c2c8c8248278917caae31ea82'] = '保存済み。変更しない場合は空欄のままにしてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_952bf87c967660b7bbd4e1eb08cefc92'] = 'シークレットキー';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c3982d696b801b4433f1a94a504ed044'] = 'イベントチケットを暗号資産（USDT、USDC）で販売。支払いの瞬間に公開コントラクトが各分配分を主催者・会場・その他のパートナーのウォレットへ直接支払います。1 回の支払いにつき 1%、固定費なし、Blokbay が資金を預かることはありません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f4f70727dc34561dfde1a3c529b6205c'] = '設定';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9a7e58ee13cb727cb7c4acc68f4cafe5'] = '設定を保存しました。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_747f7876e18f223529de1816428b040a'] = '分配率（%）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d272c069ec4cbb05fe03c3ff588a12e2'] = '分配率';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_498f79c4c5bbde77f1bceb6c86fd0f6d'] = '表示';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f8ec1ee866c62c30992ab1772d643d64'] = '支払い時に分配：';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0db81f0d3e09848fc9547259a1cba199'] = '支払いを全額 Blokbay アカウントのウォレットで受け取り、支払うべき分配分を注文に記載する';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_20e1e677c6a6cf2d98e3cbe95ead9f1a'] = 'この注文の暗号資産決済を作成できませんでした。もう一度お試しいただくか、別の方法を選んでください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_96d6b2f0c9844bc576e65825bfe0ed3b'] = 'この注文は暗号資産で支払えません。別の決済方法を選んでください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_c1c694bd849d91d0eb34bfef8c2d8894'] = 'チケット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_f3c36d3092b92ab319d7f4a66b165d67'] = 'チケット、注文 %s';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a80ff17875c335afe69c035af34dd8b9'] = '1 回の支払いで最大 7 つのウォレット（主催者を含む）。EVM ネットワーク（Ethereum、Polygon、BNB Chain、Base、Arbitrum）の USDC/USDT ウォレットを使ってください。同じアドレスですべてのネットワークで受け取れます。分配率はチケット価格に対するパーセントで、小数点以下 2 桁まで。合計で 100% を超えることはできません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_28991cce552a9967cbd58f91bd0b3798'] = 'Blokbay 暗号資産決済モジュールのキーを使用しています。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_a943d1f74e750b24d1b088ff0735e0c3'] = 'ウォレット（EVM、0x...）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_953ae48f78d4ab5a30089b327bc5582b'] = 'Webhook の署名シークレット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4bbdcd42c20eac2eb5768831fb73da74'] = '注文を自動で分配できない場合';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_2bf2c955eac59021012c6382dc1a4566'] = 'EVM ウォレット（0x...）。Blokbay アカウントと同じものがおすすめです。主催者ウォレットのないイベントの主催者分のほか、送料・手数料・分配率のない商品の代金を受け取ります。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_08fb06deb4f1265b36ce1bb78273c0f1'] = '分配分が 1 USD（または相当額）未満です';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_4b233e60aefbdcab387f6140a5ce155e'] = 'ウォレットが通貨の発行元によって凍結されています';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_355dbe0909684d008e407eb041f2172d'] = 'パートナーは主催者のほかに最大 6 人までです。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8b01792122032762a12110024a55b024'] = 'お使いの Blokbay アカウントでは自動分配がまだ有効になっていません';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_d4d44bf5b248add6d3a15d0e9ffc58f2'] = '1 つの注文に 7 つを超えるウォレット';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_cecc4d4a26c587c05903f58e5c6f06f2'] = '決済設定でメインウォレットが設定されていません';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_6025eb71008ba60fb760d7e652f2e76c'] = '注文が 10 USD（または相当額）未満です';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_8ffeedad9189faefd7c961aec29be494'] = '残り（1% の手数料を差し引いた額）';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_9c7e08abe1299fe0f9c5f895e7928880'] = '同じウォレットが 2 回入力されています。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_254f60ee71d679beae9b5c6ee08dc599'] = '分配率は 0 より大きく 100 未満のパーセントで、小数点以下 2 桁までにしてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_1141b1a567b45471dbdbdca6cc538526'] = 'パートナーの分配率の合計が 100% を超えています。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_839899ec3b6b0a2205389eed0b8b9bb2'] = 'Blokbay が分配を拒否しました';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_271df306fd86ba3117f1fb78e36c81a2'] = 'ウォレットに入力ミスがあります（チェックサムが正しくありません）。ウォレットアプリからもう一度コピーしてください。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_7a0775a3dd1b806d3a15ce4b91439bf3'] = 'ウォレットがありません。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_fdd43fa113f2292b679a1c2af8a44f5e'] = '注文全体がメインウォレットではない 1 つのウォレットに入ります';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_0503a0aa35a1ef26e603aa0f5b3b39b5'] = 'EVM ウォレットのアドレスではありません（0x に続く 40 文字）。';
+$_MODULE['<{blokbaytickets}prestashop>blokbaytickets_807c721e8bf5a84e45970d5c0c09ff8f'] = '無効な値です。';

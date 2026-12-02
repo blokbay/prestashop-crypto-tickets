@@ -1,0 +1,50 @@
+{
+    "name": "blokbay/prestashop-crypto-tickets",
+    "description": "Blokbay Crypto Tickets and Revenue Split for PrestaShop: event tickets paid in USDT or USDC, revenue split at the moment of payment between organizer, venue and partners (up to 7 wallets). 1% per payment.",
+    "type": "prestashop-module",
+    "license": "MIT",
+    "keywords": [
+        "prestashop",
+        "prestashop-module",
+        "tickets",
+        "events",
+        "revenue split",
+        "split payments",
+        "crypto payments",
+        "usdt",
+        "usdc",
+        "bitcoin",
+        "non-custodial"
+    ],
+    "homepage": "https://blokbay.com/crypto-split-payments",
+    "authors": [
+        {
+            "name": "Blokbay",
+            "email": "mail@blokbay.com",
+            "homepage": "https://blokbay.com"
+        }
+    ],
+    "support": {
+        "email": "mail@blokbay.com",
+        "docs": "https://blokbay.com/docs/api",
+        "source": "https://github.com/blokbay/prestashop-crypto-tickets"
+    },
+    "require": {
+        "php": ">=7.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "autoload": {
+        "classmap": [
+            "blokbaytickets.php",
+            "classes/"
+        ]
+    },
+    "extra": {
+        "installer-name": "blokbaytickets"
+    },
+    "config": {
+        "prepend-autoloader": false
+    }
+}
